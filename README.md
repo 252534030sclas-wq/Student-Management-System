@@ -1,4 +1,4 @@
-# Student-Management-System
+# College-Management-System
 
 1. This project is designed to manage college student information.
 2. It stores student details such as name, roll number, department and email.
